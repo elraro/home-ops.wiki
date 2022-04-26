@@ -1,1 +1,3 @@
-Welcome to the home-ops wiki!
+Welcome to my homelab wiki!
+
+See the **right-hand sidebar** for topics.
