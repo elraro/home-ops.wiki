@@ -3,3 +3,4 @@
 * [Home](https://github.com/elraro/home-ops/wiki/)
 * How-to
     * [MetalLB with BGP configuration and Mikrotik router](https://github.com/elraro/home-ops/wiki/MetalLB-with-BGP-configuration-and-Mikrotik-router)
+    * [Nvidia and k3s](https://github.com/elraro/home-ops/wiki/Nvidia-and-k3s)
