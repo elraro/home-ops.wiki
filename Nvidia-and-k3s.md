@@ -84,3 +84,5 @@ spec:
 ```
 kubectl apply -f gpu-operator-test.yaml
 ```
+
+The runtimeClass nvidia is defined [here](https://github.com/elraro/home-ops/blob/main/cluster/core/runtimeclass/nvidia.yaml).
