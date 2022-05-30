@@ -28,7 +28,7 @@ sudo apt-get update
 sudo apt-get install -y nvidia-container-runtime nvidia-utils-470-server
 ```
 
-# Test
+# containerd test
 
 ```
 sudo ctr image pull docker.io/nvidia/cuda:11.0.3-base-ubuntu20.04
