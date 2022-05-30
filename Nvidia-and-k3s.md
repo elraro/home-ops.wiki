@@ -1,3 +1,5 @@
+Support for Nvidia runtime v2 is added as of k3s 1.22. Therefore, be sure to use this version or higher.
+
 # Install Nvidia drivers
 
 ```
@@ -60,4 +62,25 @@ Thu May 26 15:36:18 2022
 |=============================================================================|
 |  No running processes found                                                 |
 +-----------------------------------------------------------------------------+
+```
+
+# Pod test
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: gpu-operator-test
+spec:
+  restartPolicy: OnFailure
+  runtimeClassName: nvidia
+  containers:
+  - name: cuda-vector-add
+    image: "nvidia/samples:vectoradd-cuda11.2.1"
+    resources:
+      limits:
+         nvidia.com/gpu: 1
+```
+```
+kubectl apply -f gpu-operator-test.yaml
 ```
