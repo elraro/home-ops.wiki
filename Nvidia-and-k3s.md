@@ -27,7 +27,7 @@ distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
 sudo apt-get update
 ```
 ```
-sudo apt-get install -y nvidia-container-runtime nvidia-utils-470-server
+sudo apt-get install -y nvidia-container-runtime nvidia-utils-470-server libnvidia-encode-470-server
 ```
 
 # containerd test
