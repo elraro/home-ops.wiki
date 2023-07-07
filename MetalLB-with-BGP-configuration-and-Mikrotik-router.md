@@ -35,6 +35,43 @@ spec:
     crds:
       enabled: true
 ```
+```
+apiVersion: metallb.io/v1beta1
+kind: BGPAdvertisement
+metadata:
+  name: advertisement
+  namespace: metallb-system
+spec:
+  ipAddressPools:
+    - homepool
+    - workpool
+  peers:
+    - peer
+```
+```
+apiVersion: metallb.io/v1beta1
+kind: IPAddressPool
+metadata:
+  name: homepool
+  namespace: metallb-system
+spec:
+  autoAssign: false
+  addresses:
+    - "${METALLB_RANGE_HOME}"
+```
+```
+apiVersion: metallb.io/v1beta2
+kind: BGPPeer
+metadata:
+  name: peer
+  namespace: metallb-system
+spec:
+  myASN: 65533
+  peerASN: 65534
+  peerAddress: 192.168.202.1
+```
+
+You can find more details here: https://github.com/elraro/home-ops/tree/main/cluster/core/metallb-system
 
 The `peer-address` is the IP address of your Mikrotik router. I have used as `peer-asn` 65534 and for `my-asn` 65533.
 
