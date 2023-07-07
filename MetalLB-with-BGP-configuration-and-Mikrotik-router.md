@@ -75,3 +75,13 @@ You can find more details here: https://github.com/elraro/home-ops/tree/main/clu
 
 The `peer-address` is the IP address of your Mikrotik router. I have used as `peer-asn` 65534 and for `my-asn` 65533.
 
+To create a new BGP Connection in Mikrotik, open `WinBox` > `Routing` > `BGP` > `Tab Connection` > `New`
+
+![imagen](https://github.com/elraro/home-ops/assets/1223299/890ec326-6755-45d9-8502-29fb00fd6639)
+
+`AS` must be the `peerASN`. Also the `Remote Address` must be your `IPAddressPool`
+
+Check if the BGP is working in `Sessions` tab.
+
+![imagen](https://github.com/elraro/home-ops/assets/1223299/fd62f044-b6d2-40db-9476-405a0d0817e5)
+
