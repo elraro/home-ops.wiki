@@ -19,7 +19,7 @@ spec:
   chart:
     spec:
       chart: metallb
-      version: 0.12.1
+      version: 0.13.10
       sourceRef:
         kind: HelmRepository
         name: metallb-charts
@@ -32,22 +32,8 @@ spec:
     remediation:
       retries: 3
   values:
-    configInline:
-      peers:
-        - peer-address: 192.168.202.1
-          peer-asn: 65534
-          my-asn: 65533
-      address-pools:
-        - name: home
-          protocol: bgp
-          addresses:
-            - "${METALLB_RANGE_HOME}"
-          auto-assign: false
-        - name: work
-          protocol: bgp
-          addresses:
-            - "${METALLB_RANGE_WORK}"
-          auto-assign: false
+    crds:
+      enabled: true
 ```
 
 The `peer-address` is the IP address of your Mikrotik router. I have used as `peer-asn` 65534 and for `my-asn` 65533.
