@@ -6,3 +6,4 @@
     * [Nvidia and k3s](https://github.com/elraro/home-ops/wiki/Nvidia-and-k3s)
     * [k3s Custom DNS](https://github.com/elraro/home-ops/wiki/k3s-custom-dns)
     * [k3s prune images](https://github.com/elraro/home-ops/wiki/k3s-prune-images)
+    * [flux](https://github.com/elraro/home-ops/wiki/flux)
