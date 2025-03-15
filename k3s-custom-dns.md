@@ -2,14 +2,14 @@ Create a file /etc/rancher/k3s/resolv.conf with the following data.
 
 `vi /etc/rancher/k3s/resolv.conf`
 
-`nameserver <DNS_IP_1>`
-`nameserver <DNS_IP_2>`
-`search <DOMAIN_1> <DOMAIN_2>`
+```nameserver <DNS_IP_1>
+nameserver <DNS_IP_2>
+search <DOMAIN_1> <DOMAIN_2>```
 
 Edit /etc/rancher/k3s/config.yaml with the following data.
 
-`kubelet-arg:`
-  `- "resolv-conf=/etc/rancher/k3s/resolv.conf"`
+```kubelet-arg:
+  - "resolv-conf=/etc/rancher/k3s/resolv.conf"```
 
 Now restart the k3s service using following command.
 
