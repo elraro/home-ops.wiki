@@ -1,6 +1,6 @@
 Create a file /etc/rancher/k3s/resolv.conf with the following data.
 
-vi /etc/rancher/k3s/resolv.conf
+`vi /etc/rancher/k3s/resolv.conf`
 
 Data:
 
@@ -28,3 +28,5 @@ kubectl delete pod $(kubectl get pod -n kube-system | grep coredns | awk '{print
 Run the following command to verify whether the DNS has been updated.
 
 kubectl debug -it $(kubectl get pod -n kube-system | grep coredns | awk '{print $1}') -n kube-system --image=busybox:1.28 --target=coredns -- cat /etc/resolv.conf
+
+Source: https://docs.opsramp.com/platform-features/nextgen-gateways/how-to-guide/manually-add-dns-name/
