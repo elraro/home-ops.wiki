@@ -8,8 +8,8 @@ Create a file /etc/rancher/k3s/resolv.conf with the following data.
 
 Edit /etc/rancher/k3s/config.yaml with the following data.
 
-```kubelet-arg:
-  - "resolv-conf=/etc/rancher/k3s/resolv.conf"```
+    kubelet-arg:
+      - "resolv-conf=/etc/rancher/k3s/resolv.conf"
 
 Now restart the k3s service using following command.
 
