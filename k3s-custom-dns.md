@@ -2,9 +2,9 @@ Create a file /etc/rancher/k3s/resolv.conf with the following data.
 
 `vi /etc/rancher/k3s/resolv.conf`
 
-```nameserver <DNS_IP_1>
-nameserver <DNS_IP_2>
-search <DOMAIN_1> <DOMAIN_2>```
+    nameserver <DNS_IP_1>
+    nameserver <DNS_IP_2>
+    search <DOMAIN_1> <DOMAIN_2>
 
 Edit /etc/rancher/k3s/config.yaml with the following data.
 
